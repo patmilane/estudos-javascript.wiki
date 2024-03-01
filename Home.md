@@ -1,6 +1,6 @@
 **# Where can I get some?**
 
-- ![#f03c15](TEXTO AAAAA) `#f03c15`
+$${\color{red}WELCOME\space \color{lightblue}TO\space \color{orange}MY WIKI PAGE}$$
 
 
 ### There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. 
